@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gapmean-lab"
+version = "0.1.0"
+description = "Exact simulation of mean gap exponents in two-generator semigroups (arXiv:2612.29229)"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["gapmean_lab"]
